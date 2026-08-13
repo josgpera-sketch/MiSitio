@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">Mi Sitio Web</h1>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Bienvenido a mi sitio web</h2>
+                <p>Esta página fue creada para probar el funcionamiento de un hosting.</p>
+                <a href="#nosotros" class="btn" id="btn-conocer">Conocer más</a>
+            </div>
+        </section>
+
+        <section id="nosotros" class="section">
+            <div class="container">
+                <h2>Nosotros</h2>
+                <p>
+                    Esta es una página de demostración utilizada para comprobar que el sitio
+                    está correctamente publicado en Internet. Su único propósito es verificar
+                    que el hosting sirve correctamente archivos HTML, CSS y JavaScript.
+                </p>
+            </div>
+        </section>
+
+        <section id="servicios" class="section section-alt">
+            <div class="container">
+                <h2>Servicios</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Diseño Web</h3>
+                        <p>Creación de interfaces limpias, modernas y adaptables a cualquier dispositivo.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Desarrollo</h3>
+                        <p>Construcción de sitios ligeros con HTML, CSS y JavaScript puro, sin frameworks.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Soporte</h3>
+                        <p>Asistencia básica para publicar y mantener tu página funcionando en el hosting.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <div class="container">
+                <h2>Contacto</h2>
+                <div class="contacto-info">
+                    <p><strong>Correo:</strong> contacto@ejemplo.com</p>
+                    <p><strong>Teléfono:</strong> 555-555-5555</p>
+                </div>
+
+                <form id="form-contacto" class="formulario">
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar</button>
+                </form>
+                <p id="mensaje-exito" class="mensaje-exito" hidden>Mensaje de prueba enviado correctamente.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mi Sitio Web</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
